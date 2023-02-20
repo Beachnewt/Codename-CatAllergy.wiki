@@ -35,9 +35,14 @@ Cats Run this Café is a café interior designing puzzle game where the cats det
 ![image](https://user-images.githubusercontent.com/114512809/220208567-61746e25-e097-4d5d-83da-3b3cbbf50b0a.png)
 - - -
 # 3 Game Objectives
+The objective is to solve the various puzzles by designing a café that suits the needs of the café and the cats. Cats will have needs that can be met with the right placement and the overall layout will have to meet the café’s needs.
 - - -
 # 4 Platform Recommendations
+This game is made with Unity and designed for any PC or desktop.
 - - -
 # 5 The Premise
+In “Cats Run this Café!”, you are an aspiring cat café entrepreneur, but the affordable location of your café poses some difficulties. On top of that, the cats you are hosting from the local adoption center seem to all have their own quirks! Thankfully your most of your appliances, décor, and other café elements are easily rearrangeable. Set up for each day and manage the café with your power-ups to be successful.
 ## 5.1 Game Setting
+The larger vision of this game will have the player work on multiple café settings with their own requirements, but this early build will have 1-2 cafés. These cafés will be set in various towns and cities. 
 ## 5.2 Player's Role
+The player is the manager of the café which involves designing the café layout, babysitting the cats, and making sure the café runs smoothly during its hours of operation.
